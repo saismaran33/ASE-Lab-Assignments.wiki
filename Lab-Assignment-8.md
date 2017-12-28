@@ -11,7 +11,7 @@
 ### Home Page
 
 
-![](https://github.com/saismaran33/Lab-Assignment-8/blob/master/Documentation/11.png)
+![](https://github.com/saismaran33/ASE-Lab-Assignments/blob/master/Lab-Assignment-8-master/Documentation/11.png)
 
 
 This is the home page of my application which contains a background image, header, input text box and a submit button. A placeholder is used to guide the users while giving the input.
@@ -19,7 +19,7 @@ This is the home page of my application which contains a background image, heade
 ### Nutritionix API and Google Knowledge Graph Search API
 
 
-![](https://github.com/saismaran33/Lab-Assignment-8/blob/master/Documentation/12.png)
+![](https://github.com/saismaran33/ASE-Lab-Assignments/blob/master/Lab-Assignment-8-master/Documentation/12.png)
 
 
 Here the user entered "chicken" as the input in the text field provided. The food details are provided by the "Google Knowledge Graph Search API". The food nutrition details are provided by the "nutritionix API".
@@ -28,13 +28,13 @@ Here the user entered "chicken" as the input in the text field provided. The foo
 ### Nutritionix API JSON Data
 
 
-![](https://github.com/saismaran33/Lab-Assignment-8/blob/master/Documentation/15.png)
+![](https://github.com/saismaran33/ASE-Lab-Assignments/blob/master/Lab-Assignment-8-master/Documentation/15.png)
 
 
 Here we can access item id, brand name, number of calories, total fat, serving size quantity and serving size unit from the JSON data. In my application I have used "Item name", "Total Calories", "Total fat" and "Serving Size" from the JSON data.
 
 
-![](https://github.com/saismaran33/Lab-Assignment-8/blob/master/Documentation/17.png)
+![](https://github.com/saismaran33/ASE-Lab-Assignments/blob/master/Lab-Assignment-8-master/Documentation/17.png)
 
 
 ### Google Knowledge Graph Search API JSON Data
@@ -48,12 +48,12 @@ Our API key should be pasted in the above link to get the JSON data from the kno
 
 
 
-![](https://github.com/saismaran33/Lab-Assignment-8/blob/master/Documentation/16.png)
+![](https://github.com/saismaran33/ASE-Lab-Assignments/blob/master/Lab-Assignment-8-master/Documentation/16.png)
 
 
 
-![](https://github.com/saismaran33/Lab-Assignment-8/blob/master/Documentation/13.png)
+![](https://github.com/saismaran33/ASE-Lab-Assignments/blob/master/Lab-Assignment-8-master/Documentation/13.png)
 
 
 
-![](https://github.com/saismaran33/Lab-Assignment-8/blob/master/Documentation/14.png)
+![](https://github.com/saismaran33/ASE-Lab-Assignments/blob/master/Lab-Assignment-8-master/Documentation/14.png)
