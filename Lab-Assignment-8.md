@@ -1,8 +1,5 @@
 **TASK:** Using **Node.js** Express Framework, complete the following tasks.
-1. Create a Private REST service that is Mashup of at least two public REST services suitable for your project. Choose one 
-   from "Knowledge Services" category and one from "Useful Web Services" Category from the page -
-   https://docs.google.com/spreadsheets/d/1TmwAYdLE7tEHExg4UqhZ33HIc-D_quisqUslwdD4kCU/edit?ts=599da587#gid=1973386343
-   Explain how the web service would be useful for your project in the wiki page.
+1. Create a Private REST service that is Mashup of at least two public REST services suitable for your project. 
 2. Use this private web service in your web/mobile/hybrid application.
 3. Try to use a different web service and create some good use case.
 4. Application should have good UI/UX.
